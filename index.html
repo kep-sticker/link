@@ -1,0 +1,105 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   PKBM AL-HIJAZ
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link rel="icon" href="https://link.pkbmalhijaz.sch.id/asset/Asset_9.png" type="image/png">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body class="bg-white">
+  <div class="max-w-md mx-auto px-4 py-10 flex flex-col items-center space-y-6">
+   <button onclick="copyLink()" aria-label="Share" class="absolute top-6 left-4 bg-black text-white rounded-full p-3 flex items-center justify-center z-10 transition transform hover:scale-110 active:scale-95" id="copyBtn">
+    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+     <path d="M4 12v1a3 3 0 003 3h10a3 3 0 003-3v-1M16 6l-4-4m0 0L8 6m4-4v12" stroke-linecap="round" stroke-linejoin="round">
+     </path>
+    </svg>
+   </button>
+<!-- Notifikasi Disalin -->
+<div id="copiedNotif"
+    class="hidden absolute top-20 left-4 bg-green-500 text-white text-xs px-3 py-1 rounded-full shadow-md animate-pulse">
+    Link disalin!
+</div>
+
+   <img alt="Logo of PKBM AL-HIJAZ with blue colors and Arabic text" class="w-20 h-20" height="80" src="https://link.pkbmalhijaz.sch.id/asset/Asset_9.png" width="80"/>
+   <h2 class="font-semibold text-center text-black text-base leading-5">
+    PKBM AL-HIJAZ
+   </h2>
+   <p class="text-center text-black text-sm font-normal leading-5" style="font-family: 'Comic Sans MS', cursive, sans-serif;">
+    Pendidikan Non Formal Paket A-B-C <br>Setara SD-SMP-SMA.
+   </p>
+   <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center"
+    href="https://forms.gle/ooNDTJQrowbH9kx17" target="_blank">
+    <img alt="Instagram logo with gradient pink, orange, yellow colors" class="w-8 h-8 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/Google_Forms.svg" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Link Pendaftaran Murid Baru
+    </span>
+   </a>
+   <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center" href="https://wa.me/message/LH4TZV5ZA6PLP1" target="_blank">
+    <img alt="WhatsApp logo green circle with white phone icon" class="w-8 h-8 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/Whatsapp.png" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Whatsapp Admin
+    </span>
+   </a>
+   <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center" href="https://instagram.com/pkbm.alhijaz" target="_blank">
+    <img alt="Instagram logo with gradient pink, orange, yellow colors" class="w-8 h-8 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/Instagram.svg" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Instagram
+    </span>
+   </a>
+   <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center" href="https://facebook.com/alhijaz.pkbm" target="_blank">
+    <img alt="Facebook logo blue circle with white letter f" class="w-8 h-8 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/Facebook.png" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Facebook
+    </span>
+   </a>
+   <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center" href="https://www.pkbmalhijaz.sch.id" target="_blank">
+    <img class="w-8 h-8 filter invert brightness-200 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/Website.svg" fil="white" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Website
+    </span>
+   </a>
+   <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center" href="https://youtube.com/@pkbm-alhijaz" target="_blank">
+    <img class="w-auto h-6 absolute left-4" height="30" src="https://link.pkbmalhijaz.sch.id/asset/Youtube.png" width="30"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Youtube
+    </span>
+   </a>
+  </a>
+  <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center"
+    href="https://maps.app.goo.gl/RznLSKZmS71ZVUrdA" target="_blank">
+    <img class="w-8 h-8 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/Google_Maps.png" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+       Google Maps
+      </span>
+  </a>
+  <a class="w-full bg-black shadow-lg transition transform hover:scale-105 rounded-full py-3 px-6 relative flex justify-center items-center" href="https://faq.pkbmalhijaz.sch.id" target="_blank">
+    <img alt="Instagram logo with gradient pink, orange, yellow colors" class="w-8 h-8 absolute left-4" height="50" src="https://link.pkbmalhijaz.sch.id/asset/tanda-tanya.png" width="50"/>
+    <span class="text-white font-semibold text-sm text-center">
+     Sering Ditanyakan (F.A.Q)
+    </span>
+   </a>
+  </div>
+
+<!-- Script JS -->
+<script>
+    function copyLink() {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        const notif = document.getElementById('copiedNotif');
+        notif.classList.remove('hidden');
+
+        // Sembunyikan setelah 2 detik
+        setTimeout(() => {
+          notif.classList.add('hidden');
+        }, 5000);
+      }).catch(err => {
+        alert('Gagal menyalin link');
+        console.error(err);
+      });
+    }
+</script>
+ </body>
+</html>
